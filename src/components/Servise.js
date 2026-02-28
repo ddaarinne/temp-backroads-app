@@ -11,3 +11,4 @@ const Servise = ({ icon, title, text }) => {
     </article>
   );
 };
+export default Servise;
